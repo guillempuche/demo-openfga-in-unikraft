@@ -4,7 +4,7 @@
 # multi-arch index digest, the one OpenFGA signs; --platform picks the amd64
 # binary for kraftcloud/x86_64. Keep the tag in sync with versions.env
 # (checked by scripts/check-versions.sh).
-FROM --platform=linux/amd64 openfga/openfga:v1.21.0@sha256:2113c664a486b5da8d7a2cdab479e0d4e30639c80fd2c000540f645c1dbc1e55 AS openfga
+FROM --platform=linux/amd64 openfga/openfga:v1.23.1@sha256:f13741663ffebe9ad606fe9f6ed8b38120f55555cf91cdc6e7f322f642517f54 AS openfga
 
 # busybox's musl variant: one static program that gives entrypoint.sh a shell
 # (the OpenFGA image has none), to turn TLS certificates passed as environment
